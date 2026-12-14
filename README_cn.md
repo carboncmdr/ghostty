@@ -20,7 +20,7 @@
 </p>
 <p align="center">
   <a href="./LICENSE.md"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
-  <a href="https://github.com/xhqing/ghostty/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-blue?style=flat-square" /></a>
+  <a href="https://github.com/carboncmdr/ghostty/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-blue?style=flat-square" /></a>
   <img alt="Type: Project" src="https://img.shields.io/badge/Type-Project-lightgrey?style=flat-square" />
 </p>
 
@@ -141,14 +141,14 @@ SENTRY_DSN=https://e914ee84fd895c4fe324afa3e53dac76@o4507352570920960.ingest.us.
 
 MIT 许可证——见 [LICENSE.md](LICENSE.md)。
 
-Copyright (c) 2024 Mitchell Hashimoto, Ghostty contributors（原 Ghostty 项目）。Copyright (c) 2026 xhqing and contributors（本分叉）。
+Copyright (c) 2024 Mitchell Hashimoto, Ghostty contributors（原 Ghostty 项目）。Copyright (c) 2026 carboncmdr and contributors（本分叉）。
 
 本仓库部分内容源自 [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)，于 2026-09-20 断开分叉；该部分内容保留原作者版权与 MIT 声明。
 
 ### 署名方式
 
-引用本项目时请署名到项目而非个人：注明仓库地址（`https://github.com/xhqing/ghostty`），并保留 [LICENSE.md](LICENSE.md) 中的版权声明。
+引用本项目时请署名到项目而非个人：注明仓库地址（`https://github.com/carboncmdr/ghostty`），并保留 [LICENSE.md](LICENSE.md) 中的版权声明。
 
 ### 项目地址引用
 
-仓库地址：`https://github.com/xhqing/ghostty`
+仓库地址：`https://github.com/carboncmdr/ghostty`
