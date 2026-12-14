@@ -20,7 +20,7 @@
 </p>
 <p align="center">
   <a href="./LICENSE.md"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" /></a>
-  <a href="https://github.com/xhqing/ghostty/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-blue?style=flat-square" /></a>
+  <a href="https://github.com/carboncmdr/ghostty/releases"><img alt="Version" src="https://img.shields.io/badge/Version-1.4.0-blue?style=flat-square" /></a>
   <img alt="Type: Project" src="https://img.shields.io/badge/Type-Project-lightgrey?style=flat-square" />
 </p>
 
@@ -219,15 +219,15 @@ SENTRY_DSN=https://e914ee84fd895c4fe324afa3e53dac76@o4507352570920960.ingest.us.
 
 MIT License — see [LICENSE.md](LICENSE.md).
 
-Copyright (c) 2024 Mitchell Hashimoto, Ghostty contributors (original Ghostty project). Copyright (c) 2026 xhqing and contributors (this fork).
+Copyright (c) 2024 Mitchell Hashimoto, Ghostty contributors (original Ghostty project). Copyright (c) 2026 carboncmdr and contributors (this fork).
 
 Portions of this repository originate from [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty), detached on 2026-09-20; those portions retain their original copyright and MIT notice.
 
 ### Attribution
 
-When referencing this project, please attribute it to the project rather than to any individual: include the repository URL (`https://github.com/xhqing/ghostty`) and preserve the copyright notices contained in [LICENSE.md](LICENSE.md).
+When referencing this project, please attribute it to the project rather than to any individual: include the repository URL (`https://github.com/carboncmdr/ghostty`) and preserve the copyright notices contained in [LICENSE.md](LICENSE.md).
 
 ### Referencing This Project
 
-Repository URL: `https://github.com/xhqing/ghostty`
+Repository URL: `https://github.com/carboncmdr/ghostty`
 
