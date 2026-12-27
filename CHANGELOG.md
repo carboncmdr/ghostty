@@ -4,6 +4,11 @@
 
 ## 未发布
 
+### 变更（工具命令改名 macminiRun，2026-12-27）
+
+- **为什么改**：用户 2026-12-27 立规——工具命令不用下划线，统一小驼峰；`macmini_run` 改为 `macminiRun`（其余全局工具同步：`backgroundRun` / `backgroundList` / `backgroundStop`、`macminiStatus`、`getGoal` / `createGoal` / `updateGoal`、`agentCall` / `agentWake`）。
+- **改了什么**：`.pi/APPEND_SYSTEM.md`「重活分流」一条里的工具名改 `macminiRun`。
+
 ### 变更（AGENTS.md 角色口径改为四级 agentLeader / projLeader / agentWorker / projWorker，2026-12-18）
 
 - **为什么改**：用户 2026-12-18 重定义全团队会话角色——`subLeader` 更名 `projLeader`，`Worker` 按所属项目拆成 `agentWorker` / `projWorker`，子项目会话改用 `<项目名>-projLeader` / `<项目名>-projWorker` 命名、不用负责人名字；本仓 2026-11-25 的三级口径已过期。
