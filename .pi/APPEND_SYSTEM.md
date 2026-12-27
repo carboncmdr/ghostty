@@ -21,7 +21,7 @@ Ghostty 终端的**自建分叉仓库**（2026-09-20 起与上游 ghostty-org/gh
 - **构建**：`zig build`；在 macOS 上且不需要构建 app bundle 时用 `-Demit-macos-app=false` 跳过、显著加快编译。
 - **测试（Zig）**：`zig build test`；**优先用 `-Dtest-filter=<test name>` 跑定向测试**——全量测试很慢。
 - **格式化**：Zig 用 `zig fmt .`；Swift 用 `swiftlint lint --strict --fix`；其它用 `prettier -w .`。
-- **重活分流**：完整构建 / 全量测试套件放 `macmini_run` 跑（12 核 / 32GB），不要占着用户本机。
+- **重活分流**：完整构建 / 全量测试套件放 `macminiRun` 跑（12 核 / 32GB），不要占着用户本机。
 
 ## 目录结构
 
